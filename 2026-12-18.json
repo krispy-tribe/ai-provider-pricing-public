@@ -1,0 +1,8110 @@
+{
+ "version": "2026-12-18",
+ "rows": [
+  {
+   "model": "DeepSeek-Flash",
+   "vendor": "minimax",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.003,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-14",
+   "hash": "36e8dd7a1e8110c7"
+  },
+  {
+   "model": "MiniMax-M2",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "678632e9fd83c768"
+  },
+  {
+   "model": "MiniMax-M2.1",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "678632e9fd83c768"
+  },
+  {
+   "model": "MiniMax-M2.1-lightning",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 2.4,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "63b9d16901f2e3b4"
+  },
+  {
+   "model": "MiniMax-M2.5",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "678632e9fd83c768"
+  },
+  {
+   "model": "MiniMax-M2.5-highspeed",
+   "vendor": "minimax",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "0e78d153c285388d"
+  },
+  {
+   "model": "MiniMax-M2.5-lightning",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 2.4,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "63b9d16901f2e3b4"
+  },
+  {
+   "model": "MiniMax-M2.7",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.06,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "536ae1852cb69745"
+  },
+  {
+   "model": "MiniMax-M2.7-highspeed",
+   "vendor": "minimax",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.06,
+   "cache_write": {
+    "5m": 0.375
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "b8984f40106780d7"
+  },
+  {
+   "model": "MiniMax-M3",
+   "vendor": "minimax",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.06,
+   "tiers": [
+    {
+     "above_context": 512000,
+     "input": 0.6,
+     "output": 2.4,
+     "cache_read": 0.12
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "13f65c5483406df9"
+  },
+  {
+   "model": "MiniMax-M3.1-Flash",
+   "vendor": "minimax",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f656a53f6712e115"
+  },
+  {
+   "model": "MiniMax-M4",
+   "vendor": "minimax",
+   "input": 0.8,
+   "output": 3.1,
+   "cache_read": 0.05,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "b9e57aaaac3e75e4"
+  },
+  {
+   "model": "MiniMax-M4-Highspeed",
+   "vendor": "minimax",
+   "input": 1.6,
+   "output": 6.2,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-14",
+   "hash": "93e88b05eba3dd9f"
+  },
+  {
+   "model": "allam-2-7b",
+   "vendor": "groq",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "aya-expanse-32b",
+   "vendor": "cohere",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-13",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "aya-expanse-8b",
+   "vendor": "cohere",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-13",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "babbage-002",
+   "vendor": "openai",
+   "input": 0.4,
+   "output": 0.4,
+   "cache_read": 0.4,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "df308e863eaab0a0"
+  },
+  {
+   "model": "c4ai-aya-expanse-32b",
+   "vendor": "cohere",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "c4ai-aya-expanse-8b",
+   "vendor": "cohere",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-12",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "chat-latest",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-11",
+   "hash": "14b10de3bd72e322",
+   "cache_write": {
+    "5m": 5
+   },
+   "from": null
+  },
+  {
+   "model": "claude-fable-5",
+   "vendor": "anthropic",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5,
+    "1h": 20
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "6a2fa2354cef2fb3",
+   "from": null
+  },
+  {
+   "model": "claude-fable-5-1",
+   "vendor": "anthropic",
+   "input": 10,
+   "output": 50,
+   "cache_read": 0.25,
+   "cache_write": {
+    "5m": 12.5,
+    "1h": 20
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "ec6a99307b8a0565",
+   "from": null
+  },
+  {
+   "model": "claude-fable-5-2",
+   "vendor": "anthropic",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 10,
+    "1h": 16
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "aa404549217d8359",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "claude-fable-5-2",
+   "vendor": "anthropic",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 10,
+    "1h": 16
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "8b371a7a284977fe",
+   "from": "2026-12-12"
+  },
+  {
+   "model": "claude-haiku-4-5",
+   "vendor": "anthropic",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 1.25,
+    "1h": 2
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f7602517ba600e29",
+   "from": null
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "vendor": "anthropic",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 1.25,
+    "1h": 2
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f7602517ba600e29"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "vendor": "anthropic",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125,
+    "1h": 0.2
+   },
+   "tiers": [
+    {
+     "above_context": 100000,
+     "input": 0.5,
+     "output": 2.5,
+     "cache_read": 0.05,
+     "cache_write": {
+      "5m": 0.625,
+      "1h": 1
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f59a2f0a227be576",
+   "from": null
+  },
+  {
+   "model": "claude-mythos-5",
+   "vendor": "anthropic",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5,
+    "1h": 20
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, litellm",
+   "checked": "2026-12-11",
+   "hash": "6a2fa2354cef2fb3",
+   "from": null
+  },
+  {
+   "model": "claude-mythos-5-1",
+   "vendor": "anthropic",
+   "input": 10,
+   "output": 50,
+   "cache_read": 0.25,
+   "cache_write": {
+    "5m": 12.5,
+    "1h": 20
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, litellm",
+   "checked": "2026-12-11",
+   "hash": "ec6a99307b8a0565",
+   "from": null
+  },
+  {
+   "model": "claude-mythos-5-2",
+   "vendor": "anthropic",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 10,
+    "1h": 16
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, litellm",
+   "checked": "2026-12-11",
+   "hash": "aa404549217d8359",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "claude-mythos-5-2",
+   "vendor": "anthropic",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 10,
+    "1h": 16
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, litellm",
+   "checked": "2026-12-12",
+   "hash": "8b371a7a284977fe",
+   "from": "2026-12-12"
+  },
+  {
+   "model": "claude-mythos-preview",
+   "vendor": "anthropic",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5,
+    "1h": 20
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "10170f2059b76dc5"
+  },
+  {
+   "model": "claude-opus-4",
+   "vendor": "anthropic",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write": {
+    "5m": 18.75,
+    "1h": 30
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-16",
+   "hash": "d9489bc606f71cab"
+  },
+  {
+   "model": "claude-opus-4-0",
+   "vendor": "anthropic",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write": {
+    "5m": 18.75,
+    "1h": 30
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-11",
+   "hash": "d9489bc606f71cab"
+  },
+  {
+   "model": "claude-opus-4-1",
+   "vendor": "anthropic",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write": {
+    "5m": 18.75,
+    "1h": 30
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-11",
+   "hash": "d9489bc606f71cab"
+  },
+  {
+   "model": "claude-opus-4-20250514",
+   "vendor": "anthropic",
+   "input": 15,
+   "output": 75,
+   "cache_read": 1.5,
+   "cache_write": {
+    "5m": 18.75,
+    "1h": 30
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-12",
+   "hash": "d9489bc606f71cab"
+  },
+  {
+   "model": "claude-opus-4-5",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651",
+   "from": null
+  },
+  {
+   "model": "claude-opus-4-5-20251101",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651"
+  },
+  {
+   "model": "claude-opus-4-6",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651",
+   "from": null
+  },
+  {
+   "model": "claude-opus-4-6-20260205",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651"
+  },
+  {
+   "model": "claude-opus-4-7",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651",
+   "from": null
+  },
+  {
+   "model": "claude-opus-4-7-20260416",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651"
+  },
+  {
+   "model": "claude-opus-4-8",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cdf9e54f9debe651",
+   "from": null
+  },
+  {
+   "model": "claude-opus-5",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1568f3d104e8825f",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "claude-opus-5",
+   "vendor": "anthropic",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25,
+    "1h": 10
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "cdf9e54f9debe651",
+   "from": "2026-12-12"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "vendor": "anthropic",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 5,
+    "1h": 8
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "0d9237fc7f8f143a",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "vendor": "anthropic",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 5,
+    "1h": 8
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "e2844357eac0d9f6",
+   "from": "2026-12-12"
+  },
+  {
+   "model": "claude-sonnet-4",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-16",
+   "hash": "e8356eeb6053833c"
+  },
+  {
+   "model": "claude-sonnet-4-0",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-11",
+   "hash": "e8356eeb6053833c",
+   "to": "2026-12-13"
+  },
+  {
+   "model": "claude-sonnet-4-0",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-13",
+   "hash": "5d1f790d0af801bf",
+   "from": "2026-12-13",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "claude-sonnet-4-0",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-15",
+   "hash": "e8356eeb6053833c",
+   "from": "2026-12-15"
+  },
+  {
+   "model": "claude-sonnet-4-20250514",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic",
+   "checked": "2026-12-12",
+   "hash": "e8356eeb6053833c"
+  },
+  {
+   "model": "claude-sonnet-4-5",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, litellm",
+   "checked": "2026-12-11",
+   "hash": "e8356eeb6053833c",
+   "from": null
+  },
+  {
+   "model": "claude-sonnet-4-5-20250929",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "e8356eeb6053833c"
+  },
+  {
+   "model": "claude-sonnet-4-6",
+   "vendor": "anthropic",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3.75,
+    "1h": 6
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e8356eeb6053833c",
+   "from": null
+  },
+  {
+   "model": "claude-sonnet-5",
+   "vendor": "anthropic",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 2.5,
+    "1h": 4
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c675daf0a6ec53dd",
+   "from": null
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "vendor": "anthropic",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5,
+    "1h": 4
+   },
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:anthropic, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "b546c8e9daea7ff9",
+   "from": null
+  },
+  {
+   "model": "codellama-34b-instruct",
+   "vendor": "perplexity",
+   "input": 0.35,
+   "output": 1.4,
+   "cache_read": 0.35,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "37843e6a170790fa"
+  },
+  {
+   "model": "codellama-70b-instruct",
+   "vendor": "perplexity",
+   "input": 0.7,
+   "output": 2.8,
+   "cache_read": 0.7,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "03f8aabd694783df"
+  },
+  {
+   "model": "codestral-2405",
+   "vendor": "mistral",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "codestral-2508",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 0.9,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "2d710c8a7e40bc3a"
+  },
+  {
+   "model": "codestral-embed-25-05",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-17",
+   "hash": "a530b9c27c110f49"
+  },
+  {
+   "model": "codestral-latest",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 0.9,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: page:mistral, models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "2d710c8a7e40bc3a"
+  },
+  {
+   "model": "codestral-mamba-latest",
+   "vendor": "mistral",
+   "input": 0.25,
+   "output": 0.25,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5b13f8017aee137b"
+  },
+  {
+   "model": "codex-auto-review",
+   "alias_of": "gpt-5.4",
+   "source": "assumption: the author's ruling of 2026-12-11. Codex Auto-review launched on GPT-5.4; OpenAI publishes no price or model for it",
+   "checked": "2026-12-11"
+  },
+  {
+   "model": "command",
+   "vendor": "cohere",
+   "input": 1,
+   "output": 2,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-11",
+   "hash": "a021f0c968915fa8"
+  },
+  {
+   "model": "command-a-03-2025",
+   "vendor": "cohere",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "command-a-plus-05-2026",
+   "vendor": "cohere",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "command-a-reasoning-08-2025",
+   "vendor": "cohere",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "command-a-translate-08-2025",
+   "vendor": "cohere",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "command-a-vision-07-2025",
+   "vendor": "cohere",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "command-light",
+   "vendor": "cohere",
+   "input": 0.3,
+   "output": 0.6,
+   "cache_read": 0.3,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-11",
+   "hash": "6fc13d682e8fe349"
+  },
+  {
+   "model": "command-nightly",
+   "vendor": "cohere",
+   "input": 1,
+   "output": 2,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a021f0c968915fa8"
+  },
+  {
+   "model": "command-r-03-2024",
+   "vendor": "cohere",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-11",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "command-r-08-2024",
+   "vendor": "cohere",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "4796559dcd361efa"
+  },
+  {
+   "model": "command-r-plus-04-2024",
+   "vendor": "cohere",
+   "input": 3,
+   "output": 15,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: page:cohere",
+   "checked": "2026-12-11",
+   "hash": "34d3c3014ef4983a"
+  },
+  {
+   "model": "command-r-plus-08-2024",
+   "vendor": "cohere",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: page:cohere, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "command-r7b-12-2024",
+   "vendor": "cohere",
+   "input": 0.0375,
+   "output": 0.15,
+   "cache_read": 0.0375,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "b46e86775931fdec"
+  },
+  {
+   "model": "command-r7b-arabic-02-2025",
+   "vendor": "cohere",
+   "input": 0.0375,
+   "output": 0.15,
+   "cache_read": 0.0375,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "b46e86775931fdec"
+  },
+  {
+   "model": "computer-use-preview",
+   "vendor": "openai",
+   "input": 3,
+   "output": 12,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "797a535af6e9a772"
+  },
+  {
+   "model": "computer-use-preview-2025-03-11",
+   "vendor": "openai",
+   "input": 3,
+   "output": 12,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "797a535af6e9a772"
+  },
+  {
+   "model": "davinci-002",
+   "vendor": "openai",
+   "input": 2,
+   "output": 2,
+   "cache_read": 2,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "e80f74a91eb898ae"
+  },
+  {
+   "model": "daybreak-blue-latest",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1,
+     "cache_write": {
+      "5m": 12.5
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "7f94fb3b8d583012"
+  },
+  {
+   "model": "daybreak-red-latest",
+   "vendor": "openai",
+   "input": 12.5,
+   "output": 75,
+   "cache_read": 1.25,
+   "cache_write": {
+    "5m": 15.625
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 25,
+     "output": 112.5,
+     "cache_read": 2.5,
+     "cache_write": {
+      "5m": 31.25
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5f20d04163b9fb34"
+  },
+  {
+   "model": "deep-research-max-preview-04-2026",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "6854dbdaea257fe8"
+  },
+  {
+   "model": "deep-research-preview-04-2026",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "6854dbdaea257fe8"
+  },
+  {
+   "model": "deep-research-pro-preview-12-2025",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 2,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1511bc1e7d6b2101"
+  },
+  {
+   "model": "deepseek-chat",
+   "vendor": "deepseek",
+   "input": 0.28,
+   "output": 0.42,
+   "cache_read": 0.028,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "ee082406124f07ff"
+  },
+  {
+   "model": "deepseek-coder",
+   "vendor": "deepseek",
+   "input": 0.14,
+   "output": 0.28,
+   "cache_read": 0.014,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "30f558227efa26d0"
+  },
+  {
+   "model": "deepseek-flash",
+   "vendor": "deepseek",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.006,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: page:deepseek, models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "49f480fafee85a99"
+  },
+  {
+   "model": "deepseek-r1",
+   "vendor": "deepseek",
+   "input": 0.55,
+   "output": 2.19,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "c0e7bdf82fc643df"
+  },
+  {
+   "model": "deepseek-reasoner",
+   "vendor": "deepseek",
+   "input": 0.28,
+   "output": 0.42,
+   "cache_read": 0.028,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "ee082406124f07ff"
+  },
+  {
+   "model": "deepseek-v3",
+   "vendor": "deepseek",
+   "input": 0.27,
+   "output": 1.1,
+   "cache_read": 0.07,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "b94bff08521cccf7"
+  },
+  {
+   "model": "deepseek-v3.2",
+   "vendor": "deepseek",
+   "input": 0.28,
+   "output": 0.4,
+   "cache_read": 0.028,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "53510ff7fe626fac"
+  },
+  {
+   "model": "deepseek-v4-1-flash-1017",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.007,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "2203f245fd0ddaca"
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "vendor": "deepseek",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.003,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "36e8dd7a1e8110c7"
+  },
+  {
+   "model": "deepseek-v4-flash-1017",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.007,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-17",
+   "hash": "2203f245fd0ddaca"
+  },
+  {
+   "model": "deepseek-v4-flash-vision-exp",
+   "vendor": "deepseek",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.003,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "36e8dd7a1e8110c7"
+  },
+  {
+   "model": "deepseek-v4-pro",
+   "vendor": "deepseek",
+   "input": 1.32,
+   "output": 3.96,
+   "cache_read": 0.044,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: page:deepseek, models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "4d3802412944046d"
+  },
+  {
+   "model": "devstral-latest",
+   "vendor": "mistral",
+   "input": 0.4,
+   "output": 2,
+   "cache_read": 0.04,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "4f109e62d675df18"
+  },
+  {
+   "model": "devstral-medium-latest",
+   "vendor": "mistral",
+   "input": 0.4,
+   "output": 2,
+   "cache_read": 0.04,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "4f109e62d675df18"
+  },
+  {
+   "model": "devstral-small-latest",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.3,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1d6b139037fabb0b"
+  },
+  {
+   "model": "ft:babbage-002",
+   "vendor": "openai",
+   "input": 1.6,
+   "output": 1.6,
+   "cache_read": 1.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a21f0f9a6eb20bc9"
+  },
+  {
+   "model": "ft:davinci-002",
+   "vendor": "openai",
+   "input": 12,
+   "output": 12,
+   "cache_read": 12,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "31c20fb777f763ac"
+  },
+  {
+   "model": "ft:gpt-3.5-turbo",
+   "vendor": "openai",
+   "input": 3,
+   "output": 6,
+   "cache_read": 3,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "efa237ee0f06b80f"
+  },
+  {
+   "model": "ft:gpt-3.5-turbo-0125",
+   "vendor": "openai",
+   "input": 3,
+   "output": 6,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2c06312ffcc4d7c9"
+  },
+  {
+   "model": "ft:gpt-3.5-turbo-0613",
+   "vendor": "openai",
+   "input": 3,
+   "output": 6,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2c06312ffcc4d7c9"
+  },
+  {
+   "model": "ft:gpt-3.5-turbo-1106",
+   "vendor": "openai",
+   "input": 3,
+   "output": 6,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2c06312ffcc4d7c9"
+  },
+  {
+   "model": "ft:gpt-4-0613",
+   "vendor": "openai",
+   "input": 30,
+   "output": 60,
+   "cache_read": 30,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d5bc21cc091a7a81"
+  },
+  {
+   "model": "ft:gpt-4.1-2025-04-14",
+   "vendor": "openai",
+   "input": 3,
+   "output": 12,
+   "cache_read": 0.75,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "eaa62d516b0b6718"
+  },
+  {
+   "model": "ft:gpt-4.1-mini-2025-04-14",
+   "vendor": "openai",
+   "input": 0.8,
+   "output": 3.2,
+   "cache_read": 0.2,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "132bf1f3faada843"
+  },
+  {
+   "model": "ft:gpt-4.1-nano-2025-04-14",
+   "vendor": "openai",
+   "input": 0.2,
+   "output": 0.8,
+   "cache_read": 0.05,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "ecbd3a4edd58b4bd"
+  },
+  {
+   "model": "ft:gpt-4o-2024-08-06",
+   "vendor": "openai",
+   "input": 3.75,
+   "output": 15,
+   "cache_read": 1.875,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "0975b52caef16ed9"
+  },
+  {
+   "model": "ft:gpt-4o-2024-11-20",
+   "vendor": "openai",
+   "input": 3.75,
+   "output": 15,
+   "cache_read": 3.75,
+   "cache_write": {
+    "5m": 1.875
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a920d6d300462531"
+  },
+  {
+   "model": "ft:gpt-4o-mini-2024-07-18",
+   "vendor": "openai",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.15,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "762f3d59b97ae7df"
+  },
+  {
+   "model": "ft:o4-mini-2025-04-16",
+   "vendor": "openai",
+   "input": 4,
+   "output": 16,
+   "cache_read": 1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "346d7d953af69a9e"
+  },
+  {
+   "model": "gemini-2.0-flash",
+   "vendor": "google",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:google",
+   "checked": "2026-12-14",
+   "hash": "a098ddda346ab8de"
+  },
+  {
+   "model": "gemini-2.0-flash-lite",
+   "vendor": "google",
+   "input": 0.075,
+   "output": 0.3,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:google",
+   "checked": "2026-12-14",
+   "hash": "b0b312328b31d725"
+  },
+  {
+   "model": "gemini-2.5-computer-use-preview-10-2025",
+   "vendor": "google",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 1.25,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 15,
+     "cache_read": 2.5
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "07f8b9ea50272840"
+  },
+  {
+   "model": "gemini-2.5-flash",
+   "vendor": "google",
+   "input": 0.3,
+   "output": 2.5,
+   "cache_read": 0.03,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c9c1e77489e9ee9d"
+  },
+  {
+   "model": "gemini-2.5-flash-lite",
+   "vendor": "google",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.01,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3d30272d9d8c11b1"
+  },
+  {
+   "model": "gemini-2.5-flash-lite-preview-09-2025",
+   "vendor": "google",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.01,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:google",
+   "checked": "2026-12-14",
+   "hash": "278aaa7b630c7530"
+  },
+  {
+   "model": "gemini-2.5-pro",
+   "vendor": "google",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "e2b4a0a9f4c80fb8",
+   "to": "2026-12-14"
+  },
+  {
+   "model": "gemini-2.5-pro",
+   "vendor": "google",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 15,
+     "cache_read": 0.25
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm (sources differ)",
+   "checked": "2026-12-14",
+   "hash": "01f17dad23b0a75e",
+   "from": "2026-12-14"
+  },
+  {
+   "model": "gemini-2.5-pro-preview-tts",
+   "vendor": "google",
+   "input": 1,
+   "output": 20,
+   "cache_read": 0.125,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "b27dbdac1e680fd7"
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "vendor": "google",
+   "input": 0.5,
+   "output": 3,
+   "cache_read": 0.05,
+   "modifiers": {
+    "service_tier": {
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d89f0a7d5bdf88d9",
+   "to": "2026-12-12"
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "vendor": "google",
+   "input": 0.5,
+   "output": 3,
+   "cache_read": 0.05,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "fa6e1e7939a7a1ba",
+   "from": "2026-12-12",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "vendor": "google",
+   "input": 0.5,
+   "output": 3,
+   "cache_read": 0.05,
+   "modifiers": {
+    "service_tier": {
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "d89f0a7d5bdf88d9",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "vendor": "google",
+   "input": 0.5,
+   "output": 3,
+   "cache_read": 0.05,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "fa6e1e7939a7a1ba",
+   "from": "2026-12-16"
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "vendor": "google",
+   "input": 0.25,
+   "output": 1.5,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "2e027987b411b47b"
+  },
+  {
+   "model": "gemini-3.1-flash-lite-preview",
+   "vendor": "google",
+   "input": 0.25,
+   "output": 1.5,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2e027987b411b47b"
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "4630644b8ed24c48",
+   "to": "2026-12-12"
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "cb12419eab017367",
+   "from": "2026-12-12",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "4630644b8ed24c48",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: page:google, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "cb12419eab017367",
+   "from": "2026-12-16"
+  },
+  {
+   "model": "gemini-3.1-pro-preview-customtools",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cb12419eab017367"
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 9,
+   "cache_read": 0.15,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f6c093a14094d922"
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "vendor": "google",
+   "input": 0.3,
+   "output": 2.5,
+   "cache_read": 0.03,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c9c1e77489e9ee9d"
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "vendor": "google",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "98543c2c08820419"
+  },
+  {
+   "model": "gemini-3.7-flash",
+   "vendor": "google",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "98543c2c08820419"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "vendor": "google",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "98543c2c08820419"
+  },
+  {
+   "model": "gemini-4-argon",
+   "vendor": "google",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "8fb9b5177a09f73f"
+  },
+  {
+   "model": "gemini-4-carbon",
+   "vendor": "google",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "8fb9b5177a09f73f"
+  },
+  {
+   "model": "gemini-4-helium-eap",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-18",
+   "hash": "cf1a8fbe1d573808"
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cf1a8fbe1d573808"
+  },
+  {
+   "model": "gemini-4-neon",
+   "vendor": "google",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.15,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "0d787e0f4749cf11"
+  },
+  {
+   "model": "gemini-exp-1114",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "tiers": [
+    {
+     "above_context": 128000,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3b432bc8ec86b9bf"
+  },
+  {
+   "model": "gemini-exp-1206",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "tiers": [
+    {
+     "above_context": 128000,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3b432bc8ec86b9bf"
+  },
+  {
+   "model": "gemini-flash-latest",
+   "vendor": "google",
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "98543c2c08820419"
+  },
+  {
+   "model": "gemini-flash-lite-latest",
+   "vendor": "google",
+   "input": 0.3,
+   "output": 2.5,
+   "cache_read": 0.03,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c9c1e77489e9ee9d"
+  },
+  {
+   "model": "gemini-gemma-2-27b-it",
+   "vendor": "google",
+   "input": 0.35,
+   "output": 1.05,
+   "cache_read": 0.35,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "49532d4e51c47637"
+  },
+  {
+   "model": "gemini-gemma-2-9b-it",
+   "vendor": "google",
+   "input": 0.35,
+   "output": 1.05,
+   "cache_read": 0.35,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "49532d4e51c47637"
+  },
+  {
+   "model": "gemini-helium",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "cf1a8fbe1d573808"
+  },
+  {
+   "model": "gemini-omni-1.1-flash",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 9,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "dcc83d22ddfa586c"
+  },
+  {
+   "model": "gemini-omni-1.2-flash",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 9,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "dcc83d22ddfa586c"
+  },
+  {
+   "model": "gemini-omni-flash-preview",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 9,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "dcc83d22ddfa586c"
+  },
+  {
+   "model": "gemini-pro-latest",
+   "vendor": "google",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cb12419eab017367"
+  },
+  {
+   "model": "gemini-robotics-er-1.6-preview",
+   "vendor": "google",
+   "input": 1,
+   "output": 5,
+   "cache_read": 1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:google",
+   "checked": "2026-12-14",
+   "hash": "186b2e9c71735250"
+  },
+  {
+   "model": "gemini-robotics-er-2-preview",
+   "vendor": "google",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "e6062630a8d8136d"
+  },
+  {
+   "model": "gemini-robotics-er-2-streaming-preview",
+   "vendor": "google",
+   "input": 1,
+   "output": 5,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "8556ac32dee45e16"
+  },
+  {
+   "model": "gemma-3-27b-it",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "tiers": [
+    {
+     "above_context": 128000,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3b432bc8ec86b9bf"
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "gemma-4-31b",
+   "vendor": "cerebras",
+   "input": 0.99,
+   "output": 1.49,
+   "cache_read": 0.99,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3212c099bae36197"
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "genie-4",
+   "vendor": "google",
+   "input": 1.5,
+   "output": 9,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "dcc83d22ddfa586c"
+  },
+  {
+   "model": "glm-4-32b-0414-128k",
+   "vendor": "zai",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3ef53edc831328c1"
+  },
+  {
+   "model": "glm-4.5",
+   "vendor": "zai",
+   "input": 0.6,
+   "output": 2.2,
+   "cache_read": 0.11,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a7f748f3f921e4b7"
+  },
+  {
+   "model": "glm-4.5-air",
+   "vendor": "zai",
+   "input": 0.2,
+   "output": 1.1,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1ec4d180b44fda8a"
+  },
+  {
+   "model": "glm-4.5-airx",
+   "vendor": "zai",
+   "input": 1.1,
+   "output": 4.5,
+   "cache_read": 1.1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "fc9875dd3410cc5b"
+  },
+  {
+   "model": "glm-4.5-flash",
+   "vendor": "zai",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f76971440e879c28"
+  },
+  {
+   "model": "glm-4.5-x",
+   "vendor": "zai",
+   "input": 2.2,
+   "output": 8.9,
+   "cache_read": 2.2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3baf15e29c48b4f2"
+  },
+  {
+   "model": "glm-4.5v",
+   "vendor": "zai",
+   "input": 0.6,
+   "output": 1.8,
+   "cache_read": 0.11,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "6ac8c76800d4e9ba"
+  },
+  {
+   "model": "glm-4.6",
+   "vendor": "zai",
+   "input": 0.6,
+   "output": 2.2,
+   "cache_read": 0.11,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a7f748f3f921e4b7"
+  },
+  {
+   "model": "glm-4.6v",
+   "vendor": "zai",
+   "input": 0.3,
+   "output": 0.9,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "ffe18b76f8837824"
+  },
+  {
+   "model": "glm-4.6v-flash",
+   "vendor": "zai",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "f76971440e879c28"
+  },
+  {
+   "model": "glm-4.7",
+   "vendor": "zai",
+   "input": 0.6,
+   "output": 2.2,
+   "cache_read": 0.11,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a7f748f3f921e4b7"
+  },
+  {
+   "model": "glm-4.7-flash",
+   "vendor": "zai",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f76971440e879c28"
+  },
+  {
+   "model": "glm-4.7-flashx",
+   "vendor": "zai",
+   "input": 0.07,
+   "output": 0.4,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "1e22b88a13f3a5fc"
+  },
+  {
+   "model": "glm-5",
+   "vendor": "zai",
+   "input": 1,
+   "output": 3.2,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "42679b405f6e33a9"
+  },
+  {
+   "model": "glm-5-2",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "model": "glm-5-code",
+   "vendor": "zai",
+   "input": 1.2,
+   "output": 5,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "83dae02fab184e85"
+  },
+  {
+   "model": "glm-5-latest",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "model": "glm-5-turbo",
+   "vendor": "zai",
+   "input": 1.2,
+   "output": 4,
+   "cache_read": 0.24,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "10972aa44c5c426d"
+  },
+  {
+   "model": "glm-5.1",
+   "vendor": "zai",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.26,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e8a4a62f19836976"
+  },
+  {
+   "model": "glm-5.2",
+   "vendor": "zai",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.26,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e8a4a62f19836976"
+  },
+  {
+   "model": "glm-5.3",
+   "vendor": "zai",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.26,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e8a4a62f19836976"
+  },
+  {
+   "model": "glm-5.3-flash",
+   "vendor": "zai",
+   "input": 0.15,
+   "output": 0.5,
+   "cache_read": 0.03,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "cb8ee46257763ea3"
+  },
+  {
+   "model": "glm-5.3-flashx",
+   "vendor": "zai",
+   "input": 0.37,
+   "output": 1.25,
+   "cache_read": 0.075,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "fd119b299f4f0734"
+  },
+  {
+   "model": "glm-5.3-flashx-legal",
+   "vendor": "zai",
+   "input": 0.37,
+   "output": 1.25,
+   "cache_read": 0.075,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "fd119b299f4f0734"
+  },
+  {
+   "model": "glm-5.4",
+   "vendor": "zai",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.26,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "e8a4a62f19836976"
+  },
+  {
+   "model": "glm-5v-turbo",
+   "vendor": "zai",
+   "input": 1.2,
+   "output": 4,
+   "cache_read": 0.24,
+   "cache_write": {
+    "5m": 0
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "10972aa44c5c426d"
+  },
+  {
+   "model": "gpt-3.5-turbo",
+   "vendor": "openai",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "gpt-3.5-turbo-0125",
+   "vendor": "openai",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d14f8dc4d6cc7690"
+  },
+  {
+   "model": "gpt-3.5-turbo-1106",
+   "vendor": "openai",
+   "input": 1,
+   "output": 2,
+   "cache_read": 1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 1
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "c76bd51ef4e5192c"
+  },
+  {
+   "model": "gpt-3.5-turbo-16k",
+   "vendor": "openai",
+   "input": 3,
+   "output": 4,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "666bd38acd840e51"
+  },
+  {
+   "model": "gpt-3.5-turbo-instruct",
+   "vendor": "openai",
+   "input": 1.5,
+   "output": 2,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2da4fce1d6bcffca"
+  },
+  {
+   "model": "gpt-3.5-turbo-instruct-0914",
+   "vendor": "openai",
+   "input": 1.5,
+   "output": 2,
+   "cache_read": 1.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2da4fce1d6bcffca"
+  },
+  {
+   "model": "gpt-4",
+   "vendor": "openai",
+   "input": 30,
+   "output": 60,
+   "cache_read": 30,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d5bc21cc091a7a81"
+  },
+  {
+   "model": "gpt-4-0613",
+   "vendor": "openai",
+   "input": 30,
+   "output": 60,
+   "cache_read": 30,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6e96de5fe6e87d94"
+  },
+  {
+   "model": "gpt-4-1106-preview",
+   "vendor": "openai",
+   "input": 10,
+   "output": 30,
+   "cache_read": 10,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d4cf6a62e4ac7c45"
+  },
+  {
+   "model": "gpt-4-turbo",
+   "vendor": "openai",
+   "input": 10,
+   "output": 30,
+   "cache_read": 10,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d4cf6a62e4ac7c45"
+  },
+  {
+   "model": "gpt-4-turbo-2024-04-09",
+   "vendor": "openai",
+   "input": 10,
+   "output": 30,
+   "cache_read": 10,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "eef914444c38ff28"
+  },
+  {
+   "model": "gpt-4.1",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "8a3c892121f1196e",
+   "cache_write": {
+    "5m": 2
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-4.1-2025-04-14",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "8a3c892121f1196e"
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "vendor": "openai",
+   "input": 0.4,
+   "output": 1.6,
+   "cache_read": 0.1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "ced52b41ae6db3a0",
+   "cache_write": {
+    "5m": 0.4
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-4.1-mini-2025-04-14",
+   "vendor": "openai",
+   "input": 0.4,
+   "output": 1.6,
+   "cache_read": 0.1,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "ced52b41ae6db3a0"
+  },
+  {
+   "model": "gpt-4.1-nano",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3f6501ef96b41a23"
+  },
+  {
+   "model": "gpt-4.1-nano-2025-04-14",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3f6501ef96b41a23"
+  },
+  {
+   "model": "gpt-4o",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 1.25,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.7
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a989857b6a5df631",
+   "cache_write": {
+    "5m": 2.5
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-4o-2024-05-13",
+   "vendor": "openai",
+   "input": 5,
+   "output": 15,
+   "cache_read": 5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "20d6b9890665a362"
+  },
+  {
+   "model": "gpt-4o-2024-08-06",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 1.25,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.7
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a989857b6a5df631"
+  },
+  {
+   "model": "gpt-4o-2024-11-20",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 1.25,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.7
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a989857b6a5df631"
+  },
+  {
+   "model": "gpt-4o-audio-preview-2024-12-17",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "gpt-4o-audio-preview-2025-06-03",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "gpt-4o-mini",
+   "vendor": "openai",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.667
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "361b1e333e070c26",
+   "cache_write": {
+    "5m": 0.15
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-4o-mini-2024-07-18",
+   "vendor": "openai",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 1.667
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "361b1e333e070c26"
+  },
+  {
+   "model": "gpt-4o-mini-audio-preview-2024-12-17",
+   "vendor": "openai",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "4796559dcd361efa"
+  },
+  {
+   "model": "gpt-4o-mini-search-preview",
+   "vendor": "openai",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "21c2205f46c2cdae"
+  },
+  {
+   "model": "gpt-4o-mini-search-preview-2025-03-11",
+   "vendor": "openai",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "21c2205f46c2cdae"
+  },
+  {
+   "model": "gpt-4o-search-preview",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 1.25,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "7dfbd2e0c96759c5"
+  },
+  {
+   "model": "gpt-4o-search-preview-2025-03-11",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 1.25,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "7dfbd2e0c96759c5"
+  },
+  {
+   "model": "gpt-5",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "74dc0efd48617b23"
+  },
+  {
+   "model": "gpt-5-2025-08-07",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "74dc0efd48617b23"
+  },
+  {
+   "model": "gpt-5-chat",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5-chat-latest",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5-codex",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5-mini",
+   "vendor": "openai",
+   "input": 0.25,
+   "output": 2,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "80d0d7adb45e138e"
+  },
+  {
+   "model": "gpt-5-mini-2025-08-07",
+   "vendor": "openai",
+   "input": 0.25,
+   "output": 2,
+   "cache_read": 0.025,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "80d0d7adb45e138e"
+  },
+  {
+   "model": "gpt-5-nano",
+   "vendor": "openai",
+   "input": 0.05,
+   "output": 0.4,
+   "cache_read": 0.005,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3e06f20e16551059"
+  },
+  {
+   "model": "gpt-5-nano-2025-08-07",
+   "vendor": "openai",
+   "input": 0.05,
+   "output": 0.4,
+   "cache_read": 0.005,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3e06f20e16551059"
+  },
+  {
+   "model": "gpt-5-pro",
+   "vendor": "openai",
+   "input": 15,
+   "output": 120,
+   "cache_read": 15,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "fb0a5c9248ddb41a"
+  },
+  {
+   "model": "gpt-5-pro-2025-10-06",
+   "vendor": "openai",
+   "input": 15,
+   "output": 120,
+   "cache_read": 15,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "fb0a5c9248ddb41a"
+  },
+  {
+   "model": "gpt-5-search-api",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6",
+   "cache_write": {
+    "5m": 1.25
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5-search-api-2025-10-14",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5.1",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "74dc0efd48617b23",
+   "cache_write": {
+    "5m": 1.25
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.1-2025-11-13",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "74dc0efd48617b23"
+  },
+  {
+   "model": "gpt-5.1-chat-latest",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5.1-codex",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5.1-codex-max",
+   "vendor": "openai",
+   "input": 1.25,
+   "output": 10,
+   "cache_read": 0.125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5185733732759ce6"
+  },
+  {
+   "model": "gpt-5.1-codex-mini",
+   "vendor": "openai",
+   "input": 0.25,
+   "output": 2,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a90c2c15c68bf941"
+  },
+  {
+   "model": "gpt-5.2",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "6e5dcf4e41e0b8d7",
+   "cache_write": {
+    "5m": 1.75
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.2-2025-12-11",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6e5dcf4e41e0b8d7"
+  },
+  {
+   "model": "gpt-5.2-chat-latest",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a9a298054cc56827"
+  },
+  {
+   "model": "gpt-5.2-codex",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a9a298054cc56827"
+  },
+  {
+   "model": "gpt-5.2-pro",
+   "vendor": "openai",
+   "input": 21,
+   "output": 168,
+   "cache_read": 21,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "de82db23d5f0578d",
+   "cache_write": {
+    "5m": 21
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.2-pro-2025-12-11",
+   "vendor": "openai",
+   "input": 21,
+   "output": 168,
+   "cache_read": 21,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "de82db23d5f0578d"
+  },
+  {
+   "model": "gpt-5.3-chat-latest",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a9a298054cc56827"
+  },
+  {
+   "model": "gpt-5.3-codex",
+   "vendor": "openai",
+   "input": 1.75,
+   "output": 14,
+   "cache_read": 0.175,
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e7f73d875f47abcf",
+   "cache_write": {
+    "5m": 1.75
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.4",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 15,
+   "cache_read": 0.25,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 5,
+     "output": 22.5,
+     "cache_read": 0.5
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "5804f0db156b80a0",
+   "cache_write": {
+    "5m": 2.5
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.4-2026-03-05",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 15,
+   "cache_read": 0.25,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 5,
+     "output": 22.5,
+     "cache_read": 0.5
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5804f0db156b80a0"
+  },
+  {
+   "model": "gpt-5.4-mini",
+   "vendor": "openai",
+   "input": 0.75,
+   "output": 4.5,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1476f6795f0085df",
+   "cache_write": {
+    "5m": 0.75
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.4-mini-2026-03-17",
+   "vendor": "openai",
+   "input": 0.75,
+   "output": 4.5,
+   "cache_read": 0.075,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1476f6795f0085df"
+  },
+  {
+   "model": "gpt-5.4-nano",
+   "vendor": "openai",
+   "input": 0.2,
+   "output": 1.25,
+   "cache_read": 0.02,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "26211c2d115fe3c9",
+   "cache_write": {
+    "5m": 0.2
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.4-nano-2026-03-17",
+   "vendor": "openai",
+   "input": 0.2,
+   "output": 1.25,
+   "cache_read": 0.02,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "26211c2d115fe3c9"
+  },
+  {
+   "model": "gpt-5.4-pro",
+   "vendor": "openai",
+   "input": 30,
+   "output": 180,
+   "cache_read": 30,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 60,
+     "output": 270,
+     "cache_read": 60
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "09190d0fcfa26edf",
+   "cache_write": {
+    "5m": 30
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.4-pro-2026-03-05",
+   "vendor": "openai",
+   "input": 30,
+   "output": 180,
+   "cache_read": 30,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 60,
+     "output": 270,
+     "cache_read": 60
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "09190d0fcfa26edf"
+  },
+  {
+   "model": "gpt-5.5",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "66181d0ce767aea9",
+   "cache_write": {
+    "5m": 5
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.5-2026-04-23",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "66181d0ce767aea9"
+  },
+  {
+   "model": "gpt-5.5-cyber",
+   "vendor": "openai",
+   "input": 12.5,
+   "output": 75,
+   "cache_read": 1.25,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6496a2e226fc19a6"
+  },
+  {
+   "model": "gpt-5.5-cyber-preview",
+   "vendor": "openai",
+   "input": 12.5,
+   "output": 75,
+   "cache_read": 1.25,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6496a2e226fc19a6",
+   "cache_write": {
+    "5m": 12.5
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.5-pro",
+   "vendor": "openai",
+   "input": 30,
+   "output": 180,
+   "cache_read": 30,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 60,
+     "output": 270,
+     "cache_read": 60
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "09190d0fcfa26edf",
+   "cache_write": {
+    "5m": 30
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-5.5-pro-2026-04-23",
+   "vendor": "openai",
+   "input": 30,
+   "output": 180,
+   "cache_read": 30,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 60,
+     "output": 270,
+     "cache_read": 60
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "09190d0fcfa26edf"
+  },
+  {
+   "model": "gpt-5.6",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1,
+     "cache_write": {
+      "5m": 12.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d293bc8f47d8b767"
+  },
+  {
+   "model": "gpt-5.6-cyber",
+   "vendor": "openai",
+   "input": 12.5,
+   "output": 75,
+   "cache_read": 1.25,
+   "cache_write": {
+    "5m": 15.625
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 25,
+     "output": 112.5,
+     "cache_read": 2.5,
+     "cache_write": {
+      "5m": 31.25
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5f20d04163b9fb34",
+   "from": null
+  },
+  {
+   "model": "gpt-5.6-luna",
+   "vendor": "openai",
+   "input": 0.2,
+   "output": 1.2,
+   "cache_read": 0.02,
+   "cache_write": {
+    "5m": 0.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.4,
+     "output": 1.8,
+     "cache_read": 0.04,
+     "cache_write": {
+      "5m": 0.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "fc7ef3439b3413ef",
+   "from": null
+  },
+  {
+   "model": "gpt-5.6-sol",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1,
+     "cache_write": {
+      "5m": 12.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d293bc8f47d8b767",
+   "from": null
+  },
+  {
+   "model": "gpt-5.6-terra",
+   "vendor": "openai",
+   "input": 2,
+   "output": 12,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 18,
+     "cache_read": 0.4,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "641cc5abfc42d385",
+   "from": null
+  },
+  {
+   "model": "gpt-6-astra",
+   "vendor": "openai",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 20,
+     "output": 75,
+     "cache_read": 2,
+     "cache_write": {
+      "5m": 25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "0a0b13480d750c57",
+   "from": null
+  },
+  {
+   "model": "gpt-6-astra-healthcare",
+   "vendor": "openai",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 20,
+     "output": 75,
+     "cache_read": 2
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c0372b14e528ae09",
+   "cache_write": {
+    "5m": 10
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-6-astra-law",
+   "vendor": "openai",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 20,
+     "output": 75,
+     "cache_read": 2
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-11",
+   "hash": "d667baf2e6e76b5a",
+   "cache_write": {
+    "5m": 10
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-6-cyber",
+   "vendor": "openai",
+   "input": 20,
+   "output": 100,
+   "cache_read": 2,
+   "cache_write": {
+    "5m": 25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 40,
+     "output": 150,
+     "cache_read": 4,
+     "cache_write": {
+      "5m": 50
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-11",
+   "hash": "eac332b082833c73",
+   "from": null,
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-cyber",
+   "vendor": "openai",
+   "input": 20,
+   "output": 100,
+   "cache_read": 2,
+   "cache_write": {
+    "5m": 25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 40,
+     "output": 150,
+     "cache_read": 4
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-18",
+   "hash": "3cefeece5b22393f",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "9b02b209dc7e6cdf",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "b6408db4a12b0ed4",
+   "from": "2026-12-12",
+   "to": "2026-12-13"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-13",
+   "hash": "9b02b209dc7e6cdf",
+   "from": "2026-12-13",
+   "to": "2026-12-14"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-14",
+   "hash": "b6408db4a12b0ed4",
+   "from": "2026-12-14",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "95c8b9163e170463",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "b6408db4a12b0ed4",
+   "from": "2026-12-16",
+   "to": "2026-12-17"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-17",
+   "hash": "9b02b209dc7e6cdf",
+   "from": "2026-12-17",
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-luna",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "4ac572ad4c3529bc",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-luna-healthcare",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-12",
+   "hash": "dc7246aa42641326",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6-luna-healthcare",
+   "vendor": "openai",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write": {
+    "5m": 0.125
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 0.2,
+     "output": 0.75,
+     "cache_read": 0.02,
+     "cache_write": {
+      "5m": 0.25
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "639e40444f7184c8",
+   "from": "2026-12-15"
+  },
+  {
+   "model": "gpt-6-rosalind",
+   "vendor": "openai",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 20,
+     "output": 75,
+     "cache_read": 2,
+     "cache_write": {
+      "5m": 25
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-11",
+   "hash": "5627f096bc20eea3",
+   "from": null,
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-rosalind",
+   "vendor": "openai",
+   "input": 10,
+   "output": 50,
+   "cache_read": 1,
+   "cache_write": {
+    "5m": 12.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 20,
+     "output": 75,
+     "cache_read": 2
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-18",
+   "hash": "04462e2cdf613ade",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.4,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "bd59acdc17ff96ac",
+   "from": null
+  },
+  {
+   "model": "gpt-6.1-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "322cb8e7aef8c18c",
+   "from": null
+  },
+  {
+   "model": "gpt-6.1-sol-healthcare",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "756b597df5f1204f",
+   "cache_write": {
+    "5m": 2
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "dae5af5440b4ce8f",
+   "from": null,
+   "to": "2026-12-12"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-12",
+   "hash": "7094b683827aa0db",
+   "from": "2026-12-12",
+   "to": "2026-12-13"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-13",
+   "hash": "dae5af5440b4ce8f",
+   "from": "2026-12-13",
+   "to": "2026-12-14"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-14",
+   "hash": "7094b683827aa0db",
+   "from": "2026-12-14",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "a26a659c279e58fb",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "7094b683827aa0db",
+   "from": "2026-12-16",
+   "to": "2026-12-17"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-17",
+   "hash": "dae5af5440b4ce8f",
+   "from": "2026-12-17",
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "186bcdf25163e8a7",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.1-terra-healthcare",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-12",
+   "hash": "adbb01681b79a63f",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6.1-terra-healthcare",
+   "vendor": "openai",
+   "input": 1,
+   "output": 5,
+   "cache_read": 0.05,
+   "cache_write": {
+    "5m": 1.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 2,
+     "output": 7.5,
+     "cache_read": 0.1,
+     "cache_write": {
+      "5m": 2.5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "5aad1844f404d0e7",
+   "from": "2026-12-15"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "ccf6a10ba6bfe31c",
+   "from": null
+  },
+  {
+   "model": "gpt-6.2-astra-healthcare",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "feb62fdd1db9ae93",
+   "from": null,
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-astra-healthcare",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "2650cb4ed5d0c5ac",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-astra-law",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-11",
+   "hash": "bc6a8c64cb199fe7",
+   "from": null,
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-astra-law",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8
+    }
+   ],
+   "source": "ai-provider-pricing: page:openai, litellm",
+   "checked": "2026-12-18",
+   "hash": "00d979943596061e",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "9415af463547bee3",
+   "from": null,
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "4706a8df0aff085d",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "9415af463547bee3",
+   "from": "2026-12-16",
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "a75cdb7ca8492cfb",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.2-sol-healthcare",
+   "vendor": "openai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.1,
+   "cache_write": {
+    "5m": 2.5
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 4,
+     "output": 15,
+     "cache_read": 0.2,
+     "cache_write": {
+      "5m": 5
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "342eada7baea84b0",
+   "from": null
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "ccf6a10ba6bfe31c",
+   "to": "2026-12-15"
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-15",
+   "hash": "a8380418084b74d5",
+   "from": "2026-12-15",
+   "to": "2026-12-16"
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-16",
+   "hash": "ccf6a10ba6bfe31c",
+   "from": "2026-12-16",
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "f981a663fd61bccf",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.3-astra-healthcare",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8,
+     "cache_write": {
+      "5m": 20
+     }
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev",
+   "checked": "2026-12-12",
+   "hash": "feb62fdd1db9ae93",
+   "to": "2026-12-18"
+  },
+  {
+   "model": "gpt-6.3-astra-healthcare",
+   "vendor": "openai",
+   "input": 8,
+   "output": 40,
+   "cache_read": 0.4,
+   "cache_write": {
+    "5m": 10
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 16,
+     "output": 60,
+     "cache_read": 0.8
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "priority": 2
+    }
+   },
+   "source": "ai-provider-pricing: page:openai, models.dev, litellm",
+   "checked": "2026-12-18",
+   "hash": "2650cb4ed5d0c5ac",
+   "from": "2026-12-18"
+  },
+  {
+   "model": "gpt-audio",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "gpt-audio-1.5",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "gpt-audio-2025-08-28",
+   "vendor": "openai",
+   "input": 2.5,
+   "output": 10,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3a00585ac9a96815"
+  },
+  {
+   "model": "gpt-audio-mini",
+   "vendor": "openai",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2351b711fb8b8e2e"
+  },
+  {
+   "model": "gpt-audio-mini-2025-10-06",
+   "vendor": "openai",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2351b711fb8b8e2e"
+  },
+  {
+   "model": "gpt-audio-mini-2025-12-15",
+   "vendor": "openai",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2351b711fb8b8e2e"
+  },
+  {
+   "model": "gpt-daybreak-blue-latest",
+   "vendor": "openai",
+   "input": 5,
+   "output": 30,
+   "cache_read": 0.5,
+   "cache_write": {
+    "5m": 6.25
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 10,
+     "output": 45,
+     "cache_read": 1,
+     "cache_write": {
+      "5m": 12.5
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "7f94fb3b8d583012"
+  },
+  {
+   "model": "gpt-daybreak-red-latest",
+   "vendor": "openai",
+   "input": 12.5,
+   "output": 75,
+   "cache_read": 1.25,
+   "cache_write": {
+    "5m": 15.625
+   },
+   "tiers": [
+    {
+     "above_context": 272000,
+     "input": 25,
+     "output": 112.5,
+     "cache_read": 2.5,
+     "cache_write": {
+      "5m": 31.25
+     }
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "5f20d04163b9fb34"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "vendor": "cerebras",
+   "input": 0.35,
+   "output": 0.75,
+   "cache_read": 0.35,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a198dba29b3e3b1b"
+  },
+  {
+   "model": "gpt-rosalind-discovery",
+   "vendor": "openai",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "9401fd90dbb90eb1",
+   "cache_write": {
+    "5m": 5
+   },
+   "from": null
+  },
+  {
+   "model": "gpt-rosalind-research",
+   "vendor": "openai",
+   "input": 5,
+   "output": 25,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "9401fd90dbb90eb1",
+   "cache_write": {
+    "5m": 5
+   },
+   "from": null
+  },
+  {
+   "model": "grok-4.20",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-0309",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-0309-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-0309",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-0309-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-0309-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-latest-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-latest-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-beta-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-0304",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-0304-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-0304-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-non-reasoning-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-experimental-beta-reasoning-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-0309",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-beta-0309",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-beta-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-experimental-beta-0304",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-experimental-beta-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-multi-agent-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-non-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-non-reasoning-gv2",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-non-reasoning-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-reasoning",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-reasoning-gv2",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.20-reasoning-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.3",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.3-latest",
+   "vendor": "xai",
+   "input": 1.25,
+   "output": 2.5,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2.5,
+     "output": 5,
+     "cache_read": 0.4
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "441fe5f191cd745f"
+  },
+  {
+   "model": "grok-4.5",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.3,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 0.6
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "97e2376318833e92"
+  },
+  {
+   "model": "grok-4.5-latest",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.3,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 0.6
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "97e2376318833e92"
+  },
+  {
+   "model": "grok-4.6",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: page:xai, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "15c5ee756f580fd8"
+  },
+  {
+   "model": "grok-4.6-latest",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "15c5ee756f580fd8"
+  },
+  {
+   "model": "grok-4.7",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "15c5ee756f580fd8"
+  },
+  {
+   "model": "grok-4.7-latest",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.5,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 1
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "15c5ee756f580fd8"
+  },
+  {
+   "model": "grok-build-0.1",
+   "vendor": "xai",
+   "input": 1,
+   "output": 2,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2,
+     "output": 4,
+     "cache_read": 0.4
+    }
+   ],
+   "source": "ai-provider-pricing: page:xai, litellm",
+   "checked": "2026-12-11",
+   "hash": "5afbd7ea8dd05e67"
+  },
+  {
+   "model": "grok-build-latest",
+   "vendor": "xai",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.3,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 4,
+     "output": 12,
+     "cache_read": 0.6
+    }
+   ],
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.8
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "97e2376318833e92"
+  },
+  {
+   "model": "grok-code-fast",
+   "vendor": "xai",
+   "input": 1,
+   "output": 2,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2,
+     "output": 4,
+     "cache_read": 0.4
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5afbd7ea8dd05e67"
+  },
+  {
+   "model": "grok-code-fast-1",
+   "vendor": "xai",
+   "input": 1,
+   "output": 2,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2,
+     "output": 4,
+     "cache_read": 0.4
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5afbd7ea8dd05e67"
+  },
+  {
+   "model": "grok-code-fast-1-0825",
+   "vendor": "xai",
+   "input": 1,
+   "output": 2,
+   "cache_read": 0.2,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 2,
+     "output": 4,
+     "cache_read": 0.4
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5afbd7ea8dd05e67"
+  },
+  {
+   "model": "inkling-2-small",
+   "vendor": "cerebras",
+   "input": 0.19,
+   "output": 1.5,
+   "cache_read": 0.19,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-15",
+   "hash": "a90e0e66f2b94960"
+  },
+  {
+   "model": "kimi-k2.5",
+   "vendor": "moonshotai",
+   "input": 0.6,
+   "output": 3,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1b0fbc8f90ae5d77"
+  },
+  {
+   "model": "kimi-k2.6",
+   "vendor": "moonshotai",
+   "input": 0.95,
+   "output": 4,
+   "cache_read": 0.16,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d6cee41160a1c4c2"
+  },
+  {
+   "model": "kimi-k2.7-code",
+   "vendor": "moonshotai",
+   "input": 0.95,
+   "output": 4,
+   "cache_read": 0.19,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "de11eba601d858e5"
+  },
+  {
+   "model": "kimi-k2.7-code-highspeed",
+   "vendor": "moonshotai",
+   "input": 1.9,
+   "output": 8,
+   "cache_read": 0.38,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "7b01457ed0211a73"
+  },
+  {
+   "model": "kimi-k3",
+   "vendor": "moonshotai",
+   "input": 3,
+   "output": 15,
+   "cache_read": 0.3,
+   "cache_write": {
+    "5m": 3,
+    "1h": 6
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "5d4d63956a206fcd"
+  },
+  {
+   "model": "kimi-k3.1-pro",
+   "vendor": "moonshotai",
+   "input": 2,
+   "output": 10,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 2,
+    "1h": 4
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d0dde9b6b35c322d"
+  },
+  {
+   "model": "kimi-k3.1-pro-highspeed",
+   "vendor": "moonshotai",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "cache_write": {
+    "5m": 4,
+    "1h": 8
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "9ef85ba34e3d40f9"
+  },
+  {
+   "model": "labs-leanstral-1-5",
+   "vendor": "mistral",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "labs-leanstral-1-5-1",
+   "vendor": "mistral",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "learnlm-1.5-pro-experimental",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "tiers": [
+    {
+     "above_context": 128000,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0
+    }
+   ],
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3b432bc8ec86b9bf"
+  },
+  {
+   "model": "llama-2-70b-chat",
+   "vendor": "perplexity",
+   "input": 0.7,
+   "output": 2.8,
+   "cache_read": 0.7,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "03f8aabd694783df"
+  },
+  {
+   "model": "llama-3.1-70b",
+   "vendor": "cerebras",
+   "input": 0.6,
+   "output": 0.6,
+   "cache_read": 0.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1a87be054109651f"
+  },
+  {
+   "model": "llama-3.1-70b-instruct",
+   "vendor": "perplexity",
+   "input": 1,
+   "output": 1,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "e05096512375bdee"
+  },
+  {
+   "model": "llama-3.1-8b",
+   "vendor": "cerebras",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3ef53edc831328c1"
+  },
+  {
+   "model": "llama-3.1-8b-instant",
+   "vendor": "groq",
+   "input": 0.05,
+   "output": 0.08,
+   "cache_read": 0.05,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "a2f4762b3068b8f9"
+  },
+  {
+   "model": "llama-3.1-8b-instruct",
+   "vendor": "perplexity",
+   "input": 0.2,
+   "output": 0.2,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "4879da19e9003644"
+  },
+  {
+   "model": "llama-3.3-70b",
+   "vendor": "cerebras",
+   "input": 0.85,
+   "output": 1.2,
+   "cache_read": 0.85,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5ac94f6447269cca"
+  },
+  {
+   "model": "llama-3.3-70b-versatile",
+   "vendor": "groq",
+   "input": 0.59,
+   "output": 0.79,
+   "cache_read": 0.59,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "1b7ea2c26a8d9f9c"
+  },
+  {
+   "model": "llama3.1-8b",
+   "vendor": "cerebras",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "3ef53edc831328c1"
+  },
+  {
+   "model": "lyria-3-clip-preview",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-3-pro-preview",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-3.5",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-3.5-clip-preview",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-3.5-pro-preview",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-4",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-15",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "lyria-realtime-exp",
+   "vendor": "google",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "magistral-medium",
+   "vendor": "mistral",
+   "input": 2,
+   "output": 5,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-12",
+   "hash": "54fe315bf9256dfe"
+  },
+  {
+   "model": "magistral-medium-latest",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "magistral-small",
+   "vendor": "mistral",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-12",
+   "hash": "3b39decc006c08eb"
+  },
+  {
+   "model": "magistral-small-latest",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f656a53f6712e115"
+  },
+  {
+   "model": "mercury-2",
+   "vendor": "inception",
+   "input": 0.25,
+   "output": 0.75,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "88239748a937bd5b"
+  },
+  {
+   "model": "mercury-2.5",
+   "vendor": "inception",
+   "input": 0.2,
+   "output": 0.75,
+   "cache_read": 0.02,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "c7c95500e8ad5573"
+  },
+  {
+   "model": "mercury-3",
+   "vendor": "inception",
+   "input": 0.1,
+   "output": 0.35,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "65ba34e1f1be29a5"
+  },
+  {
+   "model": "mercury-edit-2",
+   "vendor": "inception",
+   "input": 0.25,
+   "output": 0.75,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "88239748a937bd5b"
+  },
+  {
+   "model": "ministral-14b-2512",
+   "vendor": "mistral",
+   "input": 0.2,
+   "output": 0.2,
+   "cache_read": 0.02,
+   "source": "ai-provider-pricing: page:mistral, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d484051f97bf2567"
+  },
+  {
+   "model": "ministral-14b-latest",
+   "vendor": "mistral",
+   "input": 0.2,
+   "output": 0.2,
+   "cache_read": 0.02,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "d484051f97bf2567"
+  },
+  {
+   "model": "ministral-3-14b-25-12",
+   "vendor": "mistral",
+   "input": 0.2,
+   "output": 0.2,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-13",
+   "hash": "4879da19e9003644"
+  },
+  {
+   "model": "ministral-3-14b-2512",
+   "vendor": "mistral",
+   "input": 0.2,
+   "output": 0.2,
+   "cache_read": 0.02,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "d484051f97bf2567"
+  },
+  {
+   "model": "ministral-3-3b-25-12",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-13",
+   "hash": "3ef53edc831328c1"
+  },
+  {
+   "model": "ministral-3-3b-2512",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "95f104ee8b35576c"
+  },
+  {
+   "model": "ministral-3-8b-25-12",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.15,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-13",
+   "hash": "0ee6a0129929d832"
+  },
+  {
+   "model": "ministral-3-8b-2512",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.15,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "22ea49a545c785c9"
+  },
+  {
+   "model": "ministral-3b-2512",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: page:mistral, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "95f104ee8b35576c"
+  },
+  {
+   "model": "ministral-3b-latest",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.1,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "95f104ee8b35576c"
+  },
+  {
+   "model": "ministral-8b-2512",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.15,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: page:mistral, models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "22ea49a545c785c9"
+  },
+  {
+   "model": "ministral-8b-latest",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.15,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "22ea49a545c785c9"
+  },
+  {
+   "model": "mistral-5-0-flash",
+   "vendor": "mistral",
+   "input": 0.21,
+   "output": 0.6,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-17",
+   "hash": "26060c0902350e2b"
+  },
+  {
+   "model": "mistral-5-0-nano",
+   "vendor": "mistral",
+   "input": 0.105,
+   "output": 0.3,
+   "cache_read": 0.0125,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-17",
+   "hash": "04ced29106aa246e"
+  },
+  {
+   "model": "mistral-5-flash",
+   "vendor": "mistral",
+   "input": 0.21,
+   "output": 0.6,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: page:mistral, litellm",
+   "checked": "2026-12-17",
+   "hash": "26060c0902350e2b"
+  },
+  {
+   "model": "mistral-5-nano",
+   "vendor": "mistral",
+   "input": 0.105,
+   "output": 0.3,
+   "cache_read": 0.0125,
+   "source": "ai-provider-pricing: page:mistral, litellm",
+   "checked": "2026-12-17",
+   "hash": "04ced29106aa246e"
+  },
+  {
+   "model": "mistral-7b",
+   "vendor": "mistral",
+   "input": 0.25,
+   "output": 0.25,
+   "cache_read": 0.25,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-17",
+   "hash": "33062652f6b4462e"
+  },
+  {
+   "model": "mistral-7b-instruct",
+   "vendor": "perplexity",
+   "input": 0.07,
+   "output": 0.28,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "45699fe616d171ca"
+  },
+  {
+   "model": "mistral-code-agent-latest",
+   "vendor": "mistral",
+   "input": 0.4,
+   "output": 2,
+   "cache_read": 0.04,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "4f109e62d675df18"
+  },
+  {
+   "model": "mistral-code-fim-latest",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 0.9,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2d710c8a7e40bc3a"
+  },
+  {
+   "model": "mistral-code-latest",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 0.9,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "2d710c8a7e40bc3a"
+  },
+  {
+   "model": "mistral-embed-23-12",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0,
+   "cache_read": 0.1,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-17",
+   "hash": "60c71391f5172722"
+  },
+  {
+   "model": "mistral-large-2512",
+   "vendor": "mistral",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.05,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "90d3dd53bc50bb27"
+  },
+  {
+   "model": "mistral-large-3",
+   "vendor": "mistral",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.05,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "90d3dd53bc50bb27"
+  },
+  {
+   "model": "mistral-large-4",
+   "vendor": "mistral",
+   "input": 0.7,
+   "output": 2.1,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a570be3b0284307f"
+  },
+  {
+   "model": "mistral-large-4-0",
+   "vendor": "mistral",
+   "input": 0.7,
+   "output": 2.1,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a570be3b0284307f"
+  },
+  {
+   "model": "mistral-large-latest",
+   "vendor": "mistral",
+   "input": 0.7,
+   "output": 2.1,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "a570be3b0284307f"
+  },
+  {
+   "model": "mistral-medium",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-medium-2604",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-medium-3",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-medium-3-5",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-medium-3.5",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-medium-latest",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-small",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.3,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "1d6b139037fabb0b"
+  },
+  {
+   "model": "mistral-small-2603",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f656a53f6712e115"
+  },
+  {
+   "model": "mistral-small-4-0-26-03",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-13",
+   "hash": "4796559dcd361efa"
+  },
+  {
+   "model": "mistral-small-latest",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f656a53f6712e115"
+  },
+  {
+   "model": "mistral-tiny",
+   "vendor": "mistral",
+   "input": 0.25,
+   "output": 0.25,
+   "cache_read": 0.025,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "5b13f8017aee137b"
+  },
+  {
+   "model": "mistral-vibe-cli-fast",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "f656a53f6712e115"
+  },
+  {
+   "model": "mistral-vibe-cli-latest",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mistral-vibe-cli-with-tools",
+   "vendor": "mistral",
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "822dc29606467afb"
+  },
+  {
+   "model": "mixtral-8x7b-instruct",
+   "vendor": "perplexity",
+   "input": 0.07,
+   "output": 0.28,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "45699fe616d171ca"
+  },
+  {
+   "model": "moonshot-v1-128k",
+   "vendor": "moonshotai",
+   "input": 2,
+   "output": 5,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "54fe315bf9256dfe"
+  },
+  {
+   "model": "moonshot-v1-128k-vision-preview",
+   "vendor": "moonshotai",
+   "input": 2,
+   "output": 5,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "54fe315bf9256dfe"
+  },
+  {
+   "model": "moonshot-v1-32k",
+   "vendor": "moonshotai",
+   "input": 1,
+   "output": 3,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "aefa754486cdb4da"
+  },
+  {
+   "model": "moonshot-v1-32k-vision-preview",
+   "vendor": "moonshotai",
+   "input": 1,
+   "output": 3,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "aefa754486cdb4da"
+  },
+  {
+   "model": "moonshot-v1-8k",
+   "vendor": "moonshotai",
+   "input": 0.2,
+   "output": 2,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "52ca8c707d5a9579"
+  },
+  {
+   "model": "moonshot-v1-8k-vision-preview",
+   "vendor": "moonshotai",
+   "input": 0.2,
+   "output": 2,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "52ca8c707d5a9579"
+  },
+  {
+   "model": "moonshot-v1-auto",
+   "vendor": "moonshotai",
+   "input": 2,
+   "output": 5,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "54fe315bf9256dfe"
+  },
+  {
+   "model": "muse-ember-1.0",
+   "vendor": "meta",
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.004,
+   "tiers": [
+    {
+     "above_context": 200000,
+     "input": 0.3,
+     "output": 1.5,
+     "cache_read": 0.012
+    }
+   ],
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "88f8930ebcd02b8b"
+  },
+  {
+   "model": "muse-ember-1.1",
+   "vendor": "meta",
+   "input": 0.07,
+   "output": 0.35,
+   "cache_read": 0.002,
+   "source": "ai-provider-pricing: models.dev, litellm (sources differ)",
+   "checked": "2026-12-11",
+   "hash": "3565b855baefd97b"
+  },
+  {
+   "model": "muse-spark-1.1",
+   "vendor": "meta",
+   "input": 1.25,
+   "output": 4.25,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "827f72f677741d68"
+  },
+  {
+   "model": "muse-spark-1.2",
+   "vendor": "meta",
+   "input": 1.25,
+   "output": 4.25,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "827f72f677741d68"
+  },
+  {
+   "model": "muse-spark-1.2-contributor",
+   "vendor": "meta",
+   "input": 0.1,
+   "output": 0.2,
+   "cache_read": 0.002,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "7b80e8f03525b027"
+  },
+  {
+   "model": "muse-spark-1.3",
+   "vendor": "meta",
+   "input": 1.25,
+   "output": 4.25,
+   "cache_read": 0.15,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "827f72f677741d68"
+  },
+  {
+   "model": "muse-spark-1.3-contributor",
+   "vendor": "meta",
+   "input": 0.1,
+   "output": 0.2,
+   "cache_read": 0.002,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "7b80e8f03525b027"
+  },
+  {
+   "model": "muse-wonder-1.0",
+   "vendor": "meta",
+   "input": 4,
+   "output": 20,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "0eb6ee26cab8223c"
+  },
+  {
+   "model": "north-mini-code-1-0",
+   "vendor": "cohere",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "north-mini-code-1.0",
+   "vendor": "cohere",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "north-small-translate-09-2026",
+   "vendor": "cohere",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "north-small-translate-1.0",
+   "vendor": "cohere",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "f080e0387471b25d"
+  },
+  {
+   "model": "o1",
+   "vendor": "openai",
+   "input": 15,
+   "output": 60,
+   "cache_read": 7.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "0f16c6d753465d2a"
+  },
+  {
+   "model": "o1-2024-12-17",
+   "vendor": "openai",
+   "input": 15,
+   "output": 60,
+   "cache_read": 7.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "0f16c6d753465d2a"
+  },
+  {
+   "model": "o1-pro",
+   "vendor": "openai",
+   "input": 150,
+   "output": 600,
+   "cache_read": 150,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "027aac496dcc8722"
+  },
+  {
+   "model": "o1-pro-2025-03-19",
+   "vendor": "openai",
+   "input": 150,
+   "output": 600,
+   "cache_read": 150,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "027aac496dcc8722"
+  },
+  {
+   "model": "o3",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "79f2cf92b3cc7350"
+  },
+  {
+   "model": "o3-2025-04-16",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.75
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "79f2cf92b3cc7350"
+  },
+  {
+   "model": "o3-deep-research",
+   "vendor": "openai",
+   "input": 10,
+   "output": 40,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "b06243e9b4e23fa9"
+  },
+  {
+   "model": "o3-deep-research-2025-06-26",
+   "vendor": "openai",
+   "input": 10,
+   "output": 40,
+   "cache_read": 2.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "b06243e9b4e23fa9"
+  },
+  {
+   "model": "o3-mini",
+   "vendor": "openai",
+   "input": 1.1,
+   "output": 4.4,
+   "cache_read": 0.55,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "9186007f7d4ed72f"
+  },
+  {
+   "model": "o3-mini-2025-01-31",
+   "vendor": "openai",
+   "input": 1.1,
+   "output": 4.4,
+   "cache_read": 0.55,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "9186007f7d4ed72f"
+  },
+  {
+   "model": "o3-pro",
+   "vendor": "openai",
+   "input": 20,
+   "output": 80,
+   "cache_read": 20,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "215d6bc2117bdfcb"
+  },
+  {
+   "model": "o3-pro-2025-06-10",
+   "vendor": "openai",
+   "input": 20,
+   "output": 80,
+   "cache_read": 20,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "215d6bc2117bdfcb"
+  },
+  {
+   "model": "o4-mini",
+   "vendor": "openai",
+   "input": 1.1,
+   "output": 4.4,
+   "cache_read": 0.275,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.818
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "271f09412d05cc43"
+  },
+  {
+   "model": "o4-mini-2025-04-16",
+   "vendor": "openai",
+   "input": 1.1,
+   "output": 4.4,
+   "cache_read": 0.275,
+   "modifiers": {
+    "service_tier": {
+     "batch": 0.5,
+     "flex": 0.5,
+     "priority": 1.818
+    }
+   },
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "271f09412d05cc43"
+  },
+  {
+   "model": "o4-mini-deep-research",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a1ebd605a510a474"
+  },
+  {
+   "model": "o4-mini-deep-research-2025-06-26",
+   "vendor": "openai",
+   "input": 2,
+   "output": 8,
+   "cache_read": 0.5,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "a1ebd605a510a474"
+  },
+  {
+   "model": "open-mistral-7b",
+   "vendor": "mistral",
+   "input": 0.25,
+   "output": 0.25,
+   "cache_read": 0.25,
+   "source": "ai-provider-pricing: page:mistral",
+   "checked": "2026-12-15",
+   "hash": "33062652f6b4462e"
+  },
+  {
+   "model": "open-mistral-nemo",
+   "vendor": "mistral",
+   "input": 0.3,
+   "output": 0.3,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "fe9760491f911a27"
+  },
+  {
+   "model": "pixtral-large-latest",
+   "vendor": "mistral",
+   "input": 2,
+   "output": 6,
+   "cache_read": 0.2,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "bf625c594520cc30"
+  },
+  {
+   "model": "pplx-70b-chat",
+   "vendor": "perplexity",
+   "input": 0.7,
+   "output": 2.8,
+   "cache_read": 0.7,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "03f8aabd694783df"
+  },
+  {
+   "model": "pplx-70b-online",
+   "vendor": "perplexity",
+   "input": 0,
+   "output": 2.8,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "c7db7ac128e3cad2"
+  },
+  {
+   "model": "pplx-7b-chat",
+   "vendor": "perplexity",
+   "input": 0.07,
+   "output": 0.28,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "45699fe616d171ca"
+  },
+  {
+   "model": "pplx-7b-online",
+   "vendor": "perplexity",
+   "input": 0,
+   "output": 0.28,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6e731eb5becf6552"
+  },
+  {
+   "model": "qwen-3-32b",
+   "vendor": "cerebras",
+   "input": 0.4,
+   "output": 0.8,
+   "cache_read": 0.4,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "898db2a9004ff87c"
+  },
+  {
+   "model": "qwen-3.8-27b",
+   "vendor": "cerebras",
+   "input": 0.99,
+   "output": 1.49,
+   "cache_read": 0.99,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "3212c099bae36197"
+  },
+  {
+   "model": "sonar",
+   "vendor": "perplexity",
+   "input": 1,
+   "output": 1,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "e05096512375bdee"
+  },
+  {
+   "model": "sonar-deep-research",
+   "vendor": "perplexity",
+   "input": 2,
+   "output": 8,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "4388652f88605874"
+  },
+  {
+   "model": "sonar-medium-chat",
+   "vendor": "perplexity",
+   "input": 0.6,
+   "output": 1.8,
+   "cache_read": 0.6,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "13ead7f61fd7cd20"
+  },
+  {
+   "model": "sonar-medium-online",
+   "vendor": "perplexity",
+   "input": 0,
+   "output": 1.8,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "e486ea8f4586a473"
+  },
+  {
+   "model": "sonar-pro",
+   "vendor": "perplexity",
+   "input": 3,
+   "output": 15,
+   "cache_read": 3,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "34d3c3014ef4983a"
+  },
+  {
+   "model": "sonar-reasoning",
+   "vendor": "perplexity",
+   "input": 1,
+   "output": 5,
+   "cache_read": 1,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "8556ac32dee45e16"
+  },
+  {
+   "model": "sonar-reasoning-pro",
+   "vendor": "perplexity",
+   "input": 2,
+   "output": 8,
+   "cache_read": 2,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "4388652f88605874"
+  },
+  {
+   "model": "sonar-small-chat",
+   "vendor": "perplexity",
+   "input": 0.07,
+   "output": 0.28,
+   "cache_read": 0.07,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "45699fe616d171ca"
+  },
+  {
+   "model": "sonar-small-online",
+   "vendor": "perplexity",
+   "input": 0,
+   "output": 0.28,
+   "cache_read": 0,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "6e731eb5becf6552"
+  },
+  {
+   "model": "voxtral-small-2507",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.3,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1d6b139037fabb0b"
+  },
+  {
+   "model": "voxtral-small-latest",
+   "vendor": "mistral",
+   "input": 0.1,
+   "output": 0.3,
+   "cache_read": 0.01,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1d6b139037fabb0b"
+  },
+  {
+   "model": "zai-glm-5",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "model": "zai-glm-5-2",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "model": "zai-glm-5-3",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "model": "zai-glm-5-3-flash",
+   "vendor": "mistral",
+   "input": 0.15,
+   "output": 0.5,
+   "cache_read": 0.03,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "1c8c2b503607ed20"
+  },
+  {
+   "model": "zai-glm-5-4",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: models.dev, litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e",
+   "to": "2026-12-17"
+  },
+  {
+   "model": "zai-glm-5-4",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.18,
+   "source": "ai-provider-pricing: page:mistral, models.dev, litellm",
+   "checked": "2026-12-17",
+   "hash": "790f01511846480a",
+   "from": "2026-12-17"
+  },
+  {
+   "model": "zai-glm-latest",
+   "vendor": "mistral",
+   "input": 1.4,
+   "output": 4.4,
+   "cache_read": 0.14,
+   "source": "ai-provider-pricing: litellm",
+   "checked": "2026-12-11",
+   "hash": "973cf0b25b97a33e"
+  },
+  {
+   "match": "ollama/*",
+   "vendor": "local",
+   "basis": "local",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0
+  },
+  {
+   "match": "*.gguf",
+   "vendor": "local",
+   "basis": "local",
+   "input": 0,
+   "output": 0,
+   "cache_read": 0
+  }
+ ]
+}
